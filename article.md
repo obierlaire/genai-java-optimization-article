@@ -300,6 +300,7 @@ In our case, let's use Anthropic, Claude Sonnet 3.5:
 To determine how many tokens we used with Claude Code, we can aggregate the usage data:
 
 ![Terminal output displaying aggregated statistics with token counts and totals](images/15_total_token_usage_analysis.png)
+
 *Figure 15: Aggregated token usage analysis showing total tokens consumed during the analysis and optimization phases*
 
 EcoLogits calculator only accounts for output tokens, a known limitation. Both our analysis and optimisation requests generated 9,016+8,890 = 17,906 tokens.
